@@ -1,0 +1,9 @@
+# Competition scaffolding — not part of the entry.
+requirements.json
+
+# Local simulation output.
+output/
+
+# Editor / OS noise.
+.DS_Store
+node_modules/
